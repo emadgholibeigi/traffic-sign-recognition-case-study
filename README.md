@@ -13,9 +13,17 @@ The project materials also document classifier export and CPU inference optimiza
 
 ## Selected output examples
 
-The following examples are taken from the project report. They show detected signs and the corresponding class labels. The images are cropped to remove surrounding roadway context and vehicle-identifying details.
+The following examples are taken from the project report. They show detected signs and the corresponding class labels. The detection-output image is cropped to remove surrounding roadway context and vehicle-identifying details.
 
 ![Two traffic-sign detection outputs from the project report](assets/detection-outputs-from-report.jpg)
+
+### Challenging visibility conditions
+
+These two difficult-visibility examples are reproduced from page 39 of the project report. They illustrate snow-like obstruction and strong glare; they are input-scene examples, not model detections or evaluation results.
+
+![Road scene obscured by a snow-like effect, from the project report](assets/snow-obscured-road-from-report.jpg)
+
+![Road scene with strong glare and reduced visibility, from the project report](assets/glare-obscured-road-from-report.jpg)
 
 ## Documented evaluation snapshots
 
